@@ -41,7 +41,6 @@ Stajlar deneyim istiyor, deneyim kazanmanın yolu da staj. PROVIA bu döngüyü 
 
 ![Şirket Paneli](docs/screenshots/desktop-sirket.png)
 
-> **MVP notu:** Yapay zekâ değerlendirmesi ve şirket verileri bu sürümde **simülasyondur** ve demo amaçlıdır. İlerleme verileri her hesap için cihazda (`shared_preferences`) saklanır.
 
 ## Gelir modeli
 
@@ -59,9 +58,7 @@ PROVIA, Birleşmiş Milletler'in iki Sürdürülebilir Kalkınma Amacına doğru
 ## Teknolojiler
 
 - [Flutter](https://flutter.dev) **3.38.9** (Dart 3.10): Android ve web
-- `google_fonts` (Inter, JetBrains Mono), `lucide_icons`, `shared_preferences`
 
-> ⚠️ Flutter sürümünü **3.38.9**'da tutun. `lucide_icons 0.257` daha yeni Flutter sürümlerinde derlenmiyor.
 
 ## Kurulum ve çalıştırma
 
